@@ -1,0 +1,78 @@
+{
+  "summary": {
+    "totalRevenue": "Rp 425.500.000",
+    "totalTransactions": 1248,
+    "averageDailySales": "Rp 1.165.000",  
+    "topSellingFruit": "Pisang Cavendish"
+  },
+  "monthlySales": [
+    { "month": "Jan", "revenue": 28000000, "profit": 8000000 },
+    { "month": "Feb", "revenue": 30500000, "profit": 9200000 },
+    { "month": "Mar", "revenue": 32000000, "profit": 10500000 },
+    { "month": "Apr", "revenue": 35000000, "profit": 12000000 },
+    { "month": "May", "revenue": 33000000, "profit": 11000000 },
+    { "month": "Jun", "revenue": 45000000, "profit": 16000000 },
+    { "month": "Jul", "revenue": 48000000, "profit": 18000000 },
+    { "month": "Aug", "revenue": 42000000, "profit": 14000000 },
+    { "month": "Sep", "revenue": 38000000, "profit": 12500000 },
+    { "month": "Oct", "revenue": 34000000, "profit": 10800000 },
+    { "month": "Nov", "revenue": 31000000, "profit": 9800000 },
+    { "month": "Dec", "revenue": 29000000, "profit": 8500000 }
+  ],
+  "topProducts": [
+    { "name": "Pisang Cavendish", "sales": 8450 },
+    { "name": "Apel Fuji", "sales": 6200 },
+    { "name": "Mangga Harumanis", "sales": 5800 },
+    { "name": "Jeruk Medan", "sales": 4900 },
+    { "name": "Anggur Muscat", "sales": 3200 }
+  ],
+  "categoryDistribution": [
+    { "name": "Tropical", "value": 45, "fill": "#10b981" },
+    { "name": "Citrus", "value": 25, "fill": "#f59e0b" },
+    { "name": "Berries", "value": 15, "fill": "#ef4444" },
+    { "name": "Melons", "value": 10, "fill": "#0284c7" },
+    { "name": "Others", "value": 5, "fill": "#64748b" }
+  ],
+  "recentTransactions": [
+    {
+      "id": "TRX-8924",
+      "customer": "Budi Santoso",
+      "items": "Pisang, Apel, Mangga",
+      "total": 125000,
+      "date": "2026-04-05",
+      "status": "Completed"
+    },
+    {
+      "id": "TRX-8925",
+      "customer": "Siti Aminah",
+      "items": "Anggur Muscat",
+      "total": 85000,
+      "date": "2026-04-05",
+      "status": "Completed"
+    },
+    {
+      "id": "TRX-8926",
+      "customer": "Agus Pratama",
+      "items": "Jeruk Medan, Semangka",
+      "total": 65000,
+      "date": "2026-04-05",
+      "status": "Pending"
+    },
+    {
+      "id": "TRX-8927",
+      "customer": "Dian Sastro",
+      "items": "Strawberry, Blueberry",
+      "total": 145000,
+      "date": "2026-04-04",
+      "status": "Completed"
+    },
+    {
+      "id": "TRX-8928",
+      "customer": "Rizky Febian",
+      "items": "Melon, Alpukat",
+      "total": 92000,
+      "date": "2026-04-04",
+      "status": "Completed"
+    }
+  ]
+}
